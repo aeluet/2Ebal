@@ -21,8 +21,6 @@ public class PanelaController  {
 
     }
   
-
-
     @FXML
     private void itxiBotoiaSakatu(ActionEvent event) {
         try {
