@@ -1,6 +1,5 @@
 package com.azterketa;
 
-import com.azterketa.Erabiltzailea;
 import java.io.IOException;
 
 import javafx.event.ActionEvent;
