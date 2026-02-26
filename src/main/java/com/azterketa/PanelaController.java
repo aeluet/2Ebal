@@ -9,15 +9,19 @@ import javafx.scene.Scene;
 import javafx.scene.control.Label;
 import javafx.stage.Stage;
 
-public class PanelaController {
+public class PanelaController  {
 
     @FXML
     private Label mezuaLabel;
 
     // Metodo hau HasieraController-etik deitzen da
-    public void datuakKargatu(String izena) {
-        mezuaLabel.setText("Kaixo, " + izena + "! Ongi etorri panelera.");
+    public void EskuratuDatuak(String izena, String adina, String posta) {
+        mezuaLabel.setText("Izena: "+izena+ " | Adina: "+adina+
+        " | Posta: "+posta);
+
     }
+  
+
 
     @FXML
     private void itxiBotoiaSakatu(ActionEvent event) {
@@ -28,5 +32,5 @@ public class PanelaController {
         } catch (Exception e) {
             e.printStackTrace();
         }
-    }
+    }   
 }
