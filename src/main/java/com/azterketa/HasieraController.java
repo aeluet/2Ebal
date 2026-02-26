@@ -12,15 +12,15 @@ import javafx.stage.Stage;
 public class HasieraController {
 
     
-    private TextField izenaField;
+    public TextField izenaTestua;
 
     @FXML
     private void sartuBotoiaSakatu(ActionEvent event) {
         try {
-            String erabiltzailea = izenaField.getText();
+            String erabiltzailea = izenaTestua.getText();
 
             // Bigarren lehioa kargatu
-            FXMLLoader loader = new FXMLLoader(getClass().getResource("Panela.fxml"));
+            FXMLLoader loader = new FXMLLoader(getClass().getResource("panela.fxml"));
             Parent root = loader.load();
 
             // Datuak bigarren kontroladoreari pasatu

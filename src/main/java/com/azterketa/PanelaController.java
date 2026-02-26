@@ -15,16 +15,17 @@ public class PanelaController {
     private Label mezuaLabel;
 
     // Metodo hau HasieraController-etik deitzen da
-    public void datuakKargatu(String izena) {
-        mezuaLabel.setText("Kaixo, " + izena + "! Ongi etorri panelera.");
+    public void datuakKargatu(String erabiltzailea) {
+        mezuaLabel.setText("Kaixo, " + erabiltzailea + "! Ongi etorri panelera.");
     }
 
     @FXML
     private void itxiBotoiaSakatu(ActionEvent event) {
         try {
-            Parent root = FXMLLoader.load(getClass().getResource("Hasiera.fxml"));
+            Parent root = FXMLLoader.load(getClass().getResource("hasiera.fxml"));
             Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
             stage.setScene(new Scene(root, 400, 300));
+    
         } catch (Exception e) {
             e.printStackTrace();
         }
