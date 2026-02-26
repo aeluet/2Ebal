@@ -23,13 +23,14 @@ public class PanelaController {
     }
 
     @FXML
+    @SuppressWarnings("CallToPrintStackTrace")
     private void itxiBotoiaSakatu(ActionEvent event) {
         try {
             Parent root = FXMLLoader.load(getClass().getResource("hasiera.fxml"));
             Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
             stage.setScene(new Scene(root, 400, 300));
         } catch (IOException e) {
-            System.err.println("Errorea Hasiera.fxml kargatzean: " + e.getMessage());
+            e.printStackTrace();
         }
     }
 }

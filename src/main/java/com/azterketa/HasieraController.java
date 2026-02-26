@@ -21,6 +21,7 @@ public class HasieraController {
     @FXML
     private TextField postaTestua;
     @FXML
+    @SuppressWarnings("CallToPrintStackTrace")
     private void sartuBotoiaSakatu(ActionEvent event) {
         try {
             String izena = izenaTestua.getText();
@@ -43,7 +44,7 @@ public class HasieraController {
             stage.setScene(new Scene(root, 400, 300));
             stage.show();
         } catch (IOException e) {
-            System.err.println("Errorea Panela.fxml kargatzean: " + e.getMessage());
+            e.printStackTrace();
         }
     }
 }
