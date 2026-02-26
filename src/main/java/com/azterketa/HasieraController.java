@@ -11,13 +11,13 @@ import javafx.stage.Stage;
 
 public class HasieraController {
 
-    
-    private TextField izenaField;
+    @FXML
+    private TextField izenaTestua;
 
     @FXML
     private void sartuBotoiaSakatu(ActionEvent event) {
         try {
-            String erabiltzailea = izenaField.getText();
+            String erabiltzailea = izenaTestua.getText();
 
             // Bigarren lehioa kargatu
             FXMLLoader loader = new FXMLLoader(getClass().getResource("Panela.fxml"));
