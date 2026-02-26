@@ -5,8 +5,10 @@
 <AnchorPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" 
             fx:controller="com.azterketa.HasieraController" prefHeight="300.0" prefWidth="400.0">
     <children>
-        <Label layoutX="150.0" layoutY="50.0" text="Sartu zure izena:" />
+        <Label layoutX="150.0" layoutY="50.0" text="Sartu zure izena, adina eta posta:" />
         <TextField fx:id="izenaTestua" layoutX="120.0" layoutY="100.0" promptText="Izena..." />
-        <Button layoutX="170.0" layoutY="160.0" mnemonicParsing="false" onAction="#sartuBotoiaSakatu" text="Sartu" />
+        <TextField fx:id="adinaTestua" layoutX="120.0" layoutY="140.0" promptText="Adina..." />
+        <TextField fx:id="postaTestua" layoutX="120.0" layoutY="180.0" promptText="Posta..." />
+        <Button layoutX="170.0" layoutY="220.0" mnemonicParsing="false" onAction="#sartuBotoiaSakatu" text="Sartu" />
     </children>
 </AnchorPane>

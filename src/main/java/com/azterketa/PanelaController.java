@@ -16,9 +16,10 @@ public class PanelaController {
     @FXML
     private Label mezuaLabel;
 
-    // Metodo hau HasieraController-etik deitzen da
-    public void datuakKargatu(String izena) {
-        mezuaLabel.setText("Kaixo, " + izena + "! Ongi etorri panelera.");
+    // Erabiltzailea datuak jaso
+    public void erabiltzaileaKargatu(Erabiltzailea erabiltzailea) {
+        // Datuak erakutsi
+        mezuaLabel.setText(erabiltzailea.eskuratuDatuak());
     }
 
     @FXML

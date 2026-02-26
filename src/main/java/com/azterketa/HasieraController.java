@@ -1,6 +1,6 @@
 package com.azterketa;
 
-
+import com.azterketa.Erabiltzailea;
 import java.io.IOException;
 
 import javafx.event.ActionEvent;
@@ -16,11 +16,20 @@ public class HasieraController {
 
     
     @FXML
-    private TextField izenaTestua; 
+    private TextField izenaTestua;
+    @FXML
+    private TextField adinaTestua;
+    @FXML
+    private TextField postaTestua;
     @FXML
     private void sartuBotoiaSakatu(ActionEvent event) {
         try {
-            String erabiltzailea = izenaTestua.getText();
+            String izena = izenaTestua.getText();
+            int adina = Integer.parseInt(adinaTestua.getText());
+            String posta = postaTestua.getText();
+
+            // Erabiltzailea objektua sortu
+            Erabiltzailea erabiltzailea = new Erabiltzailea(adina, izena, posta);
 
             // Bigarren lehioa kargatu
             FXMLLoader loader = new FXMLLoader(getClass().getResource("panela.fxml"));
@@ -28,7 +37,7 @@ public class HasieraController {
 
             // Datuak bigarren kontroladoreari pasatu
             PanelaController controller = loader.getController();
-            controller.datuakKargatu(erabiltzailea);
+            controller.erabiltzaileaKargatu(erabiltzailea);
 
             // Eszena aldatu
             Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
