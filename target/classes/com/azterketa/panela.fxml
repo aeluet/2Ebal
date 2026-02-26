@@ -5,6 +5,8 @@
 <AnchorPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"  prefHeight="300.0" prefWidth="400.0" fx:controller="com.azterketa.PanelaController">
     <children>
         <Label fx:id="mezuaLabel" layoutX="100.0" layoutY="100.0" text="Mezua hemen agertuko da" />
+        <Label fx:id="adinaLabel" layoutX="100.0" layoutY="130.0" text="Mezua hemen agertuko da" />
+        <Label fx:id="postaLabel" layoutX="100.0" layoutY="160.0" text="Mezua hemen agertuko da" />
         <Button layoutX="160.0" layoutY="200.0" mnemonicParsing="false" text="Itzuli" onAction="#itxiBotoiaSakatu"/>
     </children>
 </AnchorPane>

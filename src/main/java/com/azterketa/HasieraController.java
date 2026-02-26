@@ -13,11 +13,16 @@ public class HasieraController {
 
     
     public TextField izenaTestua;
+    public TextField adinaTestua;
+    public TextField postaTestua;
+
 
     @FXML
     private void sartuBotoiaSakatu(ActionEvent event) {
         try {
             String erabiltzailea = izenaTestua.getText();
+            String adina = adinaTestua.getText();
+            String posta = postaTestua.getText();
 
             // Bigarren lehioa kargatu
             FXMLLoader loader = new FXMLLoader(getClass().getResource("panela.fxml"));
@@ -25,7 +30,7 @@ public class HasieraController {
 
             // Datuak bigarren kontroladoreari pasatu
             PanelaController controller = loader.getController();
-            controller.datuakKargatu(erabiltzailea);
+            controller.datuakKargatu(erabiltzailea, adina, posta);
 
             // Eszena aldatu
             Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();

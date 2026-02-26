@@ -12,11 +12,15 @@ import javafx.stage.Stage;
 public class PanelaController {
 
     @FXML
-    private Label mezuaLabel;
+    public Label mezuaLabel;
+    public Label adinaLabel;
+    public Label postaLabel;
 
     // Metodo hau HasieraController-etik deitzen da
-    public void datuakKargatu(String erabiltzailea) {
+    public void datuakKargatu(String erabiltzailea, String adina, String posta) {
         mezuaLabel.setText("Kaixo, " + erabiltzailea + "! Ongi etorri panelera.");
+        adinaLabel.setText("Adina: " + adina );
+        postaLabel.setText("Posta: " + posta );
     }
 
     @FXML
