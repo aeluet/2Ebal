@@ -6,7 +6,7 @@
             fx:controller="com.azterketa.HasieraController" prefHeight="300.0" prefWidth="400.0">
     <children>
         <Label layoutX="150.0" layoutY="50.0" text="Sartu zure izena:" />
-        <TextField fx:id="izenaTestua" layoutX="120.0" layoutY="100.0" promptText="Izena..." />
+        <TextField fx:id="izenaField" layoutX="120.0" layoutY="100.0" promptText="Izena..." text="Sartu izena hemen"/>
         <Button layoutX="170.0" layoutY="160.0" mnemonicParsing="false" onAction="#sartuBotoiaSakatu" text="Sartu" />
     </children>
 </AnchorPane>

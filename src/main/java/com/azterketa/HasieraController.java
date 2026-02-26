@@ -11,26 +11,26 @@ import javafx.stage.Stage;
 
 public class HasieraController {
 
-    
+    @FXML
     private TextField izenaField;
+    @FXML
+    private TextField adinaField;
+    @FXML
+    private TextField postaField;
 
     @FXML
     private void sartuBotoiaSakatu(ActionEvent event) {
-        try {
-            String erabiltzailea = izenaField.getText();
 
-            // Bigarren lehioa kargatu
-            FXMLLoader loader = new FXMLLoader(getClass().getResource("Panela.fxml"));
+        try {
+            FXMLLoader loader = new FXMLLoader(getClass().getResource("panela.fxml"));
             Parent root = loader.load();
 
-            // Datuak bigarren kontroladoreari pasatu
             PanelaController controller = loader.getController();
-            controller.datuakKargatu(erabiltzailea);
+            controller.datuakKargatu(izenaField.getText());
 
-            // Eszena aldatu
             Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
             stage.setScene(new Scene(root, 400, 300));
-            stage.show();
+
         } catch (Exception e) {
             e.printStackTrace();
         }
