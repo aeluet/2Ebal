@@ -1,5 +1,7 @@
 package com.azterketa;
 
+import java.io.IOException;
+
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
@@ -22,11 +24,11 @@ public class PanelaController {
     @FXML
     private void itxiBotoiaSakatu(ActionEvent event) {
         try {
-            Parent root = FXMLLoader.load(getClass().getResource("Hasiera.fxml"));
+            Parent root = FXMLLoader.load(getClass().getResource("hasiera.fxml"));
             Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
             stage.setScene(new Scene(root, 400, 300));
-        } catch (Exception e) {
-            e.printStackTrace();
+        } catch (IOException e) {
+            System.err.println("Errorea Hasiera.fxml kargatzean: " + e.getMessage());
         }
     }
 }
