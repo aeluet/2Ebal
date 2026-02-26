@@ -20,7 +20,7 @@ public class PanelaController {
     }
 
     @FXML
-    private void itxiBotoiaSakatu(ActionEvent event) {
+    void itxiBotoiaSakatu(ActionEvent event) {
         try {
             Parent root = FXMLLoader.load(getClass().getResource("Hasiera.fxml"));
             Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
