@@ -9,17 +9,26 @@ import javafx.scene.Scene;
 import javafx.scene.control.Label;
 import javafx.stage.Stage;
 
-public class PanelaController {
+public class PanelaController extends Erabiltzailea {
 
+    public PanelaController(String izena, int adina, String posta) {
+        super(izena, adina, posta);
+        //TODO Auto-generated constructor stub
+    }
     @FXML
     private Label mezuaLabel;
 
     // Metodo hau HasieraController-etik deitzen da
     @FXML
-    public void datuakKargatu(String izena) {
-        mezuaLabel.setText("Kaixo, " + izena + "! Ongi etorri panelera.");
+    public void datuakKargatu(String izena, int adina, String posta) {
+        mezuaLabel.setText("Kaixo, " + izena + adina + posta+ "! Ongi etorri panelera.");
     }
-
+    
+    @FXML
+  public String EskuratuDatuak() {
+        // TODO Auto-generated method stub
+        return super.EskuratuDatuak();
+    }
     @FXML
     private void itxiBotoiaSakatu(ActionEvent event) {
         try {
