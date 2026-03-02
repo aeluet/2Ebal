@@ -11,7 +11,7 @@ import javafx.stage.Stage;
 
 public class HasieraController {
 
-    
+    @FXML
     private TextField izenaField;
 
     @FXML
