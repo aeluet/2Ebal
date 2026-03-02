@@ -7,6 +7,11 @@
     <children>
         <Label layoutX="150.0" layoutY="50.0" text="Sartu zure izena:" />
         <TextField fx:id="izenaField" layoutX="120.0" layoutY="100.0" promptText="Izena..." />
+        <Label layoutX="150.0" layoutY="100.0" text="Sartu zure adina:" />
+        <TextField fx:id="adinaField" layoutX="120.0" layoutY="100.0" promptText="Adina..." />
+        <Label layoutX="150.0" layoutY="150.0" text="Sartu zure posta:" />
+        <TextField fx:id="postaField" layoutX="120.0" layoutY="100.0" promptText="Posta..." />
+    
         <Button layoutX="170.0" layoutY="160.0" mnemonicParsing="false" onAction="#sartuBotoiaSakatu" text="Sartu" />
     </children>
 </AnchorPane>

@@ -15,9 +15,20 @@ public class HasieraController {
     private TextField izenaField;
 
     @FXML
+    private TextField adinaField;
+
+    @FXML
+    private TextField postaField;
+
+    @FXML
     private void sartuBotoiaSakatu(ActionEvent event) {
         try {
-            String erabiltzailea = izenaField.getText();
+            String izena = izenaField.getText();
+            String adina = adinaField.getText();
+            String posta = postaField.getText();
+
+            Erabiltzailea erabiltzailea = new Erabiltzailea(izena, Integer.parseInt(adina), posta);
+
 
             // Bigarren lehioa kargatu
             FXMLLoader loader = new FXMLLoader(getClass().getResource("Panela.fxml"));
